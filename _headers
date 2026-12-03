@@ -10,3 +10,7 @@
 
 /*.html
   Cache-Control: public, max-age=300
+
+/guia-refugio-serrano.html
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet
+  Cache-Control: no-store, max-age=0

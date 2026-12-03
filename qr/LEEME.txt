@@ -1,0 +1,7 @@
+QR de la guia para huespedes de Refugio Serrano
+
+Destino: https://alquilerestemporadas.com.ar/guia-refugio-serrano.html
+
+PNG: para imprimir. SVG: version vectorial. Mantener el margen blanco.
+El enlace funcionara al subir esta carpeta completa a Cloudflare.
+Acceso discreto sin PIN: el enlace puede compartirse.
